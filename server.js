@@ -15,6 +15,8 @@ app.get("/", (req, res) => {
     res.send("🚀 Servidor funcionando...");
 });
 
+app.use('/comidas', ComidaRoute);
+
 // Iniciar servidor escutando na porta definida
 app.listen(serverPort, () => {
     console.log(`🚀 Servidor rodando em http://localhost:${serverPort} 🚀`);
